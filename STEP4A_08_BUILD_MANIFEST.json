@@ -1,0 +1,17 @@
+{
+  "stage": "STEP4A_TEST_SITE",
+  "generated_at": "2026-12-10T01:53:31.906308",
+  "exhibit_08": {
+    "floor": "1F",
+    "wall": "1F-HALL1-WALL-NC（展廳1北牆中段）",
+    "center_x_m": -1.8,
+    "center_y_m": -2.98,
+    "base_z_m": 1.15,
+    "top_z_m": 2.2660000324249268,
+    "yaw_rad": 3.1416
+  },
+  "preserved_exhibits": [
+    "10",
+    "11"
+  ]
+}
